@@ -113,7 +113,8 @@ GEM
       activesupport (>= 2)
       nokogiri (>= 1.4)
     http_parser.rb (0.8.1)
-    httpclient (2.8.3)
+    httpclient (2.11.0)
+      mutex_m
     i18n (1.15.2)
       concurrent-ruby (~> 1.0)
     jekyll (3.10.0)
@@ -256,6 +257,7 @@ GEM
     minitest (6.1.0)
       drb (~> 2.0)
       prism (>= 1.5, < 3)
+    mutex_m (0.3.0)
     net-http (0.10.0)
       net-protocol (>= 0.3.0)
       uri (>= 0.11.1)
