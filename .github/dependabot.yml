@@ -12,3 +12,7 @@ updates:
     allow:
       - dependency-name: "github-pages"
       - dependency-type: "indirect"
+    groups:
+      others:
+        patterns: ["*"]
+        exclude-patterns: ["github-pages"]
